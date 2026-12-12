@@ -61,7 +61,7 @@ Random Forest achieved the highest accuracy (65.90%) and ROC-AUC (70.84%). Logis
 
 ## 9. Project Team
 
-- Shada Ahmed Alshomrani — 2305888 — EAR
-- Ayah Abdullah Fallatah — 2307538 — EAR
-- Retaj Mohammed Alsulami — 2308228 — EAR
-- Layan Majed Qadi — 2306344 — EAR
+- Shada Ahmed Alshomrani  
+- Ayah Abdullah Fallatah 
+- Retaj Mohammed Alsulami 
+- Layan Majed Qadi
