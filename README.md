@@ -5,6 +5,9 @@
 A machine learning project that predicts whether a flight will be delayed or non-delayed using historical flight data. The project compares Logistic Regression and Random Forest.
 
 ## 2. Dataset
+The dataset used in this study was obtained from Kaggle and is publicly available at the following link:
+
+[Airlines Dataset to Predict a Delay](https://www.kaggle.com/datasets/jimschacko/airlines-dataset-to-predict-a-delay)
 
 - Number of records: 539,383
 - Target variable: Delay
